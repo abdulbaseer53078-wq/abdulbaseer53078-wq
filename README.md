@@ -1,131 +1,72 @@
-## Hi there 👋
+## Hi there 
 
-<!--
-**abdulbaseer53078-wq/abdulbaseer53078-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Computer+Science+Student;Backend+Developer;Quant+Finance+Enthusiast;Open+Source+Contributor" alt="Typing SVG" />
+</p>
 
-Here are some ideas to get you started:
+### About Me:
+Hey! I'm Abdul Baseer, a developer specializing in Backend Development and Open Source, with a deep interest in Quant Finance and Web Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<div align="center">
+I'm very passionate about everything I love, and I bring a lot of fun, weird, interesting ideas to life. I call them SideQuests, and the process of building them out is what I like to call lore-maxxing.
 
-<!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Abdul%20Baseer&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Student%20%7C%20Developer%20%7C%20Builder&descAlignY=55&descSize=18" width="100%"/>
+I nerd out about:
 
-<!-- Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6E57F7&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Abdul+Baseer+👋;Undergrad+%40+GITAM+University;Turning+caffeine+into+code+☕;Always+learning%2C+always+building+🚀" alt="Typing SVG" />
+- Quant Finance & Algorithmic Trading
+- Data Structures & Algorithms
+- Web Development
+- Open Source
+- Backend Architecture
+- Databases
+- Mathematics
+- Retro gaming
 
-</div>
+One recurring theme in my work: taking insanely complex systems and building scaled-down versions of them just to understand how they tick.
 
----
+### Currently Working On
 
-## 🧑‍💻 About Me
+- Personal projects to build my portfolio
+- Studying Data Structures & Algorithms
+- Exploring Web Development and Quant Finance
+- Goal for 2025: Land my first internship & contribute to open source
 
-```yaml
-name: Y Abdul Baseer
-location: India 🇮🇳
-university: GITAM University
-degree: Undergraduate (B.Tech)
-status: Student by day, coder by night
-currently_learning: ["DSA", "Web Dev", "Open Source"]
-looking_for: ["Internships", "Collaborations", "Cool Projects"]
-fun_fact: My code works... I just don't know why 😅
-```
+Follow along to stay in the loop :p
 
----
+### Tech Stack
 
-## ⚡ Quick Facts
+**Speaking to Machines**
 
-| 🎓 | Undergraduate student at **GITAM University** |
-|---|---|
-| 💡 | Passionate about building things that matter |
-| 🌱 | Currently leveling up in **DSA & Full Stack** |
-| 🤝 | Open to collaborate on interesting projects |
-| 📫 | Always happy to connect! |
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
----
+**Building the Architecture**
 
-## 🛠️ Tech Stack
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-<div align="center">
+**The Frontend Facade**
 
-<!-- Add/remove icons based on your actual stack -->
-<img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,git,github,vscode,linux&theme=dark" />
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 
-</div>
+**Storing the Lore (Databases)**
 
----
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 
-## 📊 GitHub Stats
+**The Utilities**
 
-<div align="center">
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&row=1&column=6" />
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" />
-
-</div>
-
----
-
-## 📌 What I'm Up To
-
-- 🔭 Working on **personal projects** to build my portfolio
-- 📚 Studying **Data Structures & Algorithms**
-- 🌐 Exploring **Web Development**
-- 🎯 Goal for 2025: Land my first internship & contribute to open source
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
+### Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/YOUR_TWITTER)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://YOUR_PORTFOLIO_URL)
 
-</div>
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=6E57F7&style=flat-square&label=Profile+Views" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=abdulbaseer53078-wq&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
