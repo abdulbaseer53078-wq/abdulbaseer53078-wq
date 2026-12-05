@@ -1,4 +1,4 @@
-## Hi there 
+## Hi there 👋
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Computer+Science+Student;Backend+Developer;Quant+Finance+Enthusiast;Open+Source+Contributor" alt="Typing SVG" />
@@ -30,6 +30,36 @@ One recurring theme in my work: taking insanely complex systems and building sca
 - Goal for 2025: Land my first internship & contribute to open source
 
 Follow along to stay in the loop :p
+
+### Featured Projects
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3 align="center">Stock Price Predictor</h3>
+      <p align="center">
+        <img src="assets/stock-predictor.png" alt="Stock Price Predictor" width="100%" />
+      </p>
+      <p align="center">
+        A machine learning project that predicts stock prices using historical data and time-series analysis. Built with Python and Jupyter Notebook.
+      </p>
+      <p align="center">
+        <a href="https://github.com/abdulbaseer53078-wq/YOUR_REPO_NAME">
+          <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Project" />
+        </a>
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">More Coming Soon</h3>
+      <p align="center">
+        <img src="https://via.placeholder.com/400x220?text=Project+Coming+Soon" alt="Coming Soon" width="100%" />
+      </p>
+      <p align="center">
+        Currently working on new SideQuests. Stay tuned!
+      </p>
+    </td>
+  </tr>
+</table>
 
 ### Tech Stack
 
